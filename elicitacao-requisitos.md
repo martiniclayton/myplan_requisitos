@@ -47,6 +47,7 @@ Um barbeiro tem um sistema de planos mensal em sua barbearia, onde os clientes p
 
 ### Fora do Escopo
 * Agendamento pelo sistema será implementado em novas atualizações do sistema.
+* Sistema de pagamento dentro da aplicação e página de cliente.
 * Notificações no WhatsApp do cliente sobre informações de seu plano, como quantidades sobrando, novidades, promoções.
 
 ### Definições Rápidas
