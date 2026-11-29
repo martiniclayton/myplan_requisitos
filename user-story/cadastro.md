@@ -24,3 +24,8 @@
    * **RNF-002:** O sistema deverá armazenar o e-mail com asteristicos, limitando que qualquer pessoa com acesso ao banco visualize os dados do cliente.
    * **RNF-003:** A interface do sistema deverá se adaptar a todos os tipos de telas, como desktop, tablet e mobile.
    * **RNF-004:** O dados enviados pelo cadastro deverá ser repassado somente em conexões seguras criptografadas.
+  
+5. ### Definição de Concluído
+   * Todos os critérios de aceitação deverão ser validados por testes de funcionalidades por casos de testes.
+   * Funcionalidade deve possuir testes unitários.
+   * Funcionalidade testestada e aprovada no fluxo manual.
