@@ -7,6 +7,7 @@ Projeto de análise e engenharia de requisitos para uma aplicação web de plano
 * **Definição_Escopo.md**: Definição inicial do escopo do projeto, mostrando o objetivo, premissas e o que será implementado no MVP
 * **elicitacao-requisitos.md:** Aqui foi extraido os requisitos funcionais e não funcionais da reuniao inicial.
 * **especificacoes:** Pasta que armazena os arquivos de especificações das funcionalidades.
+* **modelagem** Pasta que armazena os diagramas UML
 
 ### Tecnologias utilizadas
 - Git e Github.
